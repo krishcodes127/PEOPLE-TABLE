@@ -1,38 +1,119 @@
-.App {
+body {
+  background: #f4f5fa;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 70%;
+  margin: 80px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
   text-align: center;
+  box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.1);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+  font-weight: bold;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+p {
+  color: #777;
+  margin-bottom: 30px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.inputs {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.inputs div {
+  width: 30%;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.buttons {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.clear-btn {
+  background: #e5e5e5;
+}
+
+button:first-child {
+  background: #4c5fff;
   color: white;
+  font-weight: bold;
 }
 
-.App-link {
-  color: #61dafb;
+.tableBox {
+  margin-top: 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.noData {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  color: #666;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #f3f6ff;
+  padding: 15px;
+  text-align: left;
+  color: #444;
+}
+
+td {
+  padding: 15px;
+  border-top: 1px solid #eee;
+}
+
+.remove {
+  background: #ffd5d5;
+  color: #b34444;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
 }
